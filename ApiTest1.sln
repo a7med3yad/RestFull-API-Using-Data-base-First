@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiTest1", "ApiTest1\ApiTest1.csproj", "{C105EFF4-3081-46B6-AE0D-B9E07C3DDCED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C105EFF4-3081-46B6-AE0D-B9E07C3DDCED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C105EFF4-3081-46B6-AE0D-B9E07C3DDCED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C105EFF4-3081-46B6-AE0D-B9E07C3DDCED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C105EFF4-3081-46B6-AE0D-B9E07C3DDCED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {28F28E36-B46F-48C3-B955-1B4279DB6ED6}
+	EndGlobalSection
+EndGlobal
